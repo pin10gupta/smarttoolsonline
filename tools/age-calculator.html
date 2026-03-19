@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Age Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Age Calculator</h1>
+<nav><a href="index.html">Home</a></nav>
+</header>
+
+<main>
+
+<div class="card">
+<input type="date" id="dob">
+<button onclick="age()">Calculate</button>
+<p id="r"></p>
+</div>
+
+</main>
+
+<script>
+function age(){
+let d=new Date(document.getElementById("dob").value);
+let t=new Date();
+document.getElementById("r").innerText=t.getFullYear()-d.getFullYear();
+}
+</script>
+
+<footer><p>© 2026 @ Pintu Gupta</p></footer>
+
+</body>
+</html>
